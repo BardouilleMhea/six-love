@@ -1,8 +1,12 @@
 # Six Love
 
-Code and data behind **Six Love**, piece on [Filed Under Mhea](https://filedundermhea.substack.com). It plays
+Code and data behind **Six Love**, piece on Filed Under Mhea. It plays
 a million hands of Caribbean partner dominoes by computer to ask two questions: how often
 does a six love really happen, and does strategy beat luck?
+
+[MHEA: Substack link here.]
+
+![Share won against pure luck](charts/06_small_edge.png)
 
 ## What's in here
 
