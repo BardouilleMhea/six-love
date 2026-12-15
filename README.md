@@ -18,7 +18,7 @@ does a six love really happen, and does strategy beat luck?
 | `notebooks/` | The whole analysis in one notebook, with plain-English notes |
 | `charts/` | The charts and drawings used in the essay |
 
-See [METHOD.md](METHOD.md) for how it all works.
+See [METHOD.md](https://github.com/BardouilleMhea/six-love/blob/main/METHOD.md) for how it all works.
 
 ## The short version
 
