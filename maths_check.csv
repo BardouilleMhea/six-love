@@ -1,0 +1,16 @@
+rule,setup,model,a_win,mean_hands,six_love
+reset,luck v luck,fair coin,0.5000,94.0000,1.0000
+reset,luck v luck,coin + winner poses next,0.5000,51.9952,1.0000
+reset,luck v luck,simulation,0.5014,45.3205,1.0000
+reset,Uncle v luck,Uncle wins each hand 61%,0.9327,56.6176,1.0000
+reset,Uncle v luck,simulation,0.9415,25.5300,1.0000
+reset_keep,luck v luck,fair coin,0.5000,63.0000,1.0000
+reset_keep,luck v luck,coin + winner poses next,0.5000,36.7210,1.0000
+reset_keep,luck v luck,simulation,0.4983,31.8802,1.0000
+reset_keep,Uncle v luck,Uncle wins each hand 61%,0.9036,43.3972,1.0000
+reset_keep,Uncle v luck,simulation,0.9205,20.4382,1.0000
+first_to_six,luck v luck,fair coin,0.5000,9.2930,0.0312
+first_to_six,luck v luck,coin + winner poses next,0.5000,9.0342,0.0614
+first_to_six,luck v luck,simulation,0.5013,9.1503,0.0608
+first_to_six,Uncle v luck,Uncle wins each hand 61%,0.7704,8.9838,0.0541
+first_to_six,Uncle v luck,simulation,0.8299,8.5765,0.1277

@@ -1,0 +1,13 @@
+rule,team_a,team_b,matches,a_win_share,six_love_share,mean_hands,median_hands,p90_hands,max_hands
+reset,Eeny Meeny,Eeny Meeny,100000,0.5014,1.0000,45.3205,33,99,569
+reset,The Uncle,Eeny Meeny,100000,0.9415,1.0000,25.5300,19,54,249
+reset,Heavy Hand,Eeny Meeny,100000,0.6279,1.0000,44.1911,32,97,462
+reset,The Uncle,The Uncle,100000,0.4979,1.0000,34.1960,25,74,345
+reset_keep,Eeny Meeny,Eeny Meeny,100000,0.4983,1.0000,31.8802,23,68,301
+reset_keep,The Uncle,Eeny Meeny,100000,0.9205,1.0000,20.4382,15,41,179
+reset_keep,Heavy Hand,Eeny Meeny,100000,0.6204,1.0000,31.3750,23,66,305
+reset_keep,The Uncle,The Uncle,100000,0.4975,1.0000,24.9454,19,52,230
+first_to_six,Eeny Meeny,Eeny Meeny,100000,0.5013,0.0608,9.1503,9,11,14
+first_to_six,The Uncle,Eeny Meeny,100000,0.8299,0.1277,8.5765,9,11,14
+first_to_six,Heavy Hand,Eeny Meeny,100000,0.5792,0.0647,9.1232,9,11,14
+first_to_six,The Uncle,The Uncle,100000,0.4989,0.0920,8.9335,9,11,14
